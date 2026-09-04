@@ -1,0 +1,14 @@
+{
+  "name": "@rebornmc/tools",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RebornMC : générateur d'atlas et de textures, générateur de sons, inspection de monde.",
+  "scripts": {
+    "cli": "node src/cli.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@rebornmc/core": "workspace:*"
+  }
+}

@@ -5,6 +5,9 @@ créatures, multijoueur P2P via WebRTC. Assets 100 % originaux.
 
 ## Démarrer
 
+Prérequis : Node 22.18 ou plus récent, et pnpm 10 (`npm install -g pnpm@10`). Toujours utiliser
+`pnpm`, jamais `npm install`, sinon les workspaces ne sont pas liés.
+
 ```bash
 pnpm install
 pnpm dev            # ouvre le jeu sur http://localhost:5173
